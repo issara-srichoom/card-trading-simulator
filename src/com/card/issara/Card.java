@@ -1,22 +1,18 @@
 /**
-* Lead Author(s):
-* @author Productivity; student ID
-* @author Full name; student ID
-* <<Add additional lead authors here>>
-*
-* Other Contributors:
-* Full name; student ID or contact information if not in class
-* <<Add additional contributors (mentors, tutors, friends) here, with contact information>>
-*
-* References:
-* Morelli, R., & Walde, R. (2016).
-* Java, Java, Java: Object-Oriented Problem Solving
-* https://open.umn.edu/opentextbooks/textbooks/java-java-java-object-oriented-problem-solving
-*
-* <<Add more references here>>
-*
-* Version: 2026-11-18
-*/
+ * Lead Author(s):
+ * @author Issara Srichoom
+ * 
+ * 
+ * References:
+ * https://www.w3schools.com/java/java_files_read.asp
+ * https://www.w3schools.com/java/java_files_write.asp
+ * https://www.w3schools.com/java/java_files_create.asp
+ * https://www.geeksforgeeks.org/java/introduction-to-java-swing/
+ *  
+ * Version/date: 
+ * 11/18
+ * 
+**/
 package com.card.issara;
 
 import java.awt.Image;
