@@ -22,14 +22,18 @@ package com.card.issara;
 import java.util.ArrayList;
 
 /**
- * Purpose: The reponsibility of PackGenerator is ...
- *
- * PackGenerator is-a ...
- * PackGenerator is ...
+ * Purpose: The reponsibility of PackGenerator is to create cards for packs
  */
 public interface PackGenerator
 {
+	// How many cards are in a pack
 	int cardsPerPack = 10;
-	
-	public ArrayList<Card> generatePack(ArrayList<Card> cards);
+	/**
+	 * 
+	 * Create the cards for a pack
+	 * @param cards
+	 * @return a new list of cards of length cardsPerPack
+	 * @throws IllegalArguementException if cards is empty
+	 */
+	public ArrayList<Card> generatePack(ArrayList<Card> cards) throws IllegalArgumentException;
 }

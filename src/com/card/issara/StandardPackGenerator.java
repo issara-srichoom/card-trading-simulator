@@ -26,10 +26,10 @@ import java.util.Random;
  * Purpose: The reponsibility of StandardPackGenerator is ...
  *
  * StandardPackGenerator is-a ...
- * StandardPackGenerator is ...
  */
 public class StandardPackGenerator implements PackGenerator
 {
+	//Randomness source
 	private final Random random;
 	
 	public StandardPackGenerator()
@@ -43,8 +43,7 @@ public class StandardPackGenerator implements PackGenerator
 		ArrayList<Card> pack = new ArrayList<Card>();
 		
 		
-		
-		return pack;
+		return null;
 	}
 	
 }
