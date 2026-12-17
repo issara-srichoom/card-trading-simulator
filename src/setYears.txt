@@ -1,0 +1,148 @@
+# collection name,year it came out (approximate)
+Base,1999
+Jungle,1999
+Fossil,1999
+Base Set 2,2000
+Team Rocket,2000
+Gym Heroes,2000
+Gym Challenge,2000
+Neo Genesis,2000
+Neo Discovery,2001
+Neo Revelation,2001
+Southern Islands,2001
+Neo Destiny,2002
+Legendary Collection,2002
+Expedition Base Set,2002
+Best of Game,2002
+Aquapolis,2003
+Skyridge,2003
+Ruby & Sapphire,2003
+Sandstorm,2003
+Dragon,2003
+Team Magma vs Team Aqua,2004
+Hidden Legends,2004
+FireRed & LeafGreen,2004
+Team Rocket Returns,2004
+Deoxys,2005
+Emerald,2005
+Unseen Forces,2005
+Delta Species,2005
+Legend Maker,2006
+Holon Phantoms,2006
+Crystal Guardians,2006
+Dragon Frontiers,2006
+Power Keepers,2007
+Diamond & Pearl,2007
+Mysterious Treasures,2007
+Secret Wonders,2007
+Great Encounters,2008
+Majestic Dawn,2008
+Legends Awakened,2008
+Stormfront,2008
+Platinum,2009
+Rising Rivals,2009
+Supreme Victors,2009
+Arceus,2009
+HeartGold & SoulSilver,2010
+HS—Unleashed,2010
+HS—Undaunted,2010
+HS—Triumphant,2010
+Call of Legends,2011
+Black & White,2011
+Emerging Powers,2011
+Noble Victories,2011
+Next Destinies,2012
+Dark Explorers,2012
+Dragons Exalted,2012
+Dragon Vault,2012
+Boundaries Crossed,2012
+Plasma Storm,2013
+Plasma Freeze,2013
+Plasma Blast,2013
+Legendary Treasures,2013
+XY,2014
+Kalos Starter Set,2014
+Flashfire,2014
+Furious Fists,2014
+Phantom Forces,2014
+Primal Clash,2015
+Double Crisis,2015
+Roaring Skies,2015
+Ancient Origins,2015
+BREAKthrough,2015
+BREAKpoint,2016
+Generations,2016
+Fates Collide,2016
+Steam Siege,2016
+Evolutions,2016
+Sun & Moon,2017
+Guardians Rising,2017
+Burning Shadows,2017
+Shining Legends,2017
+Crimson Invasion,2017
+Ultra Prism,2018
+Forbidden Light,2018
+Celestial Storm,2018
+Dragon Majesty,2018
+Lost Thunder,2018
+Team Up,2019
+Detective Pikachu,2019
+Unbroken Bonds,2019
+Unified Minds,2019
+Hidden Fates,2019
+Shiny Vault,2019
+Cosmic Eclipse,2019
+Sword & Shield,2020
+Rebel Clash,2020
+Darkness Ablaze,2020
+Champion's Path,2020
+Vivid Voltage,2020
+Shining Fates,2021
+Battle Styles,2021
+Chilling Reign,2021
+Evolving Skies,2021
+Celebrations,2021
+Celebrations: Classic Collection,2021
+Fusion Strike,2021
+Brilliant Stars,2022
+Brilliant Stars Trainer Gallery,2022
+Astral Radiance,2022
+Astral Radiance Trainer Gallery,2022
+Pokémon GO,2022
+Lost Origin,2022
+Lost Origin Trainer Gallery,2022
+Silver Tempest,2022
+Silver Tempest Trainer Gallery,2022
+EX Trainer Kit Latias,2005
+EX Trainer Kit Latios,2005
+EX Trainer Kit 2 Minun,2006
+EX Trainer Kit 2 Plusle,2006
+Pokémon Rumble,2009
+Pokémon Futsal Collection,2012
+POP Series 1,2004
+POP Series 2,2005
+POP Series 3,2006
+POP Series 4,2006
+POP Series 5,2007
+POP Series 6,2007
+POP Series 7,2008
+POP Series 8,2008
+POP Series 9,2009
+Wizards Black Star Promos,1999
+Nintendo Black Star Promos,2003
+DP Black Star Promos,2007
+HGSS Black Star Promos,2010
+BW Black Star Promos,2011
+XY Black Star Promos,2013
+SM Black Star Promos,2016
+SWSH Black Star Promos,2019
+McDonald's Collection 2011,2011
+McDonald's Collection 2012,2012
+McDonald's Collection 2014,2014
+McDonald's Collection 2015,2015
+McDonald's Collection 2016,2016
+McDonald's Collection 2017,2017
+McDonald's Collection 2018,2018
+McDonald's Collection 2019,2019
+McDonald's Collection 2021,2021
+McDonald's Collection 2022,2022

@@ -1,0 +1,4 @@
+# name,price
+Standard,5
+Premium,10
+Ultra Premium,25
